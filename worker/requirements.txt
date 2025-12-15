@@ -7,7 +7,7 @@ sqlalchemy==2.0.23
 psycopg2-binary==2.9.9
 
 # Vector Database
-qdrant-client==1.6.9
+qdrant-client==1.9.0
 
 # HTTP client and S3
 httpx==0.25.2
