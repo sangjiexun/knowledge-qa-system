@@ -1,0 +1,41 @@
+# FastAPI and ASGI server
+fastapi
+uvicorn[standard]
+websockets
+
+# Database
+sqlalchemy
+alembic
+psycopg2-binary
+
+# Vector Database
+qdrant-client
+
+# Redis and Celery
+redis
+celery
+
+# HTTP client and S3
+httpx
+boto3
+
+# AI/ML
+openai
+numpy
+sentence-transformers
+
+# Document processing
+PyPDF2
+python-docx
+python-multipart
+
+# Utilities
+pydantic
+python-dotenv
+structlog
+tenacity
+
+# Development and testing
+pytest
+pytest-asyncio
+hypothesis
